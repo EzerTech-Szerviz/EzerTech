@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Átirányítás...</title>
+    <script>
+        // Ez a kód univerzális: automatikusan letakarítja a Facebook kódot a link végéről, bárhol is van az oldal
+        var currentUrl = window.location.href;
+        var cleanUrl = currentUrl.split('?')[0];
+        window.location.replace(cleanUrl);
+    </script>
+</head>
+<body>
+    <p>Átirányítás a főoldalra...</p>
+</body>
+</html>
