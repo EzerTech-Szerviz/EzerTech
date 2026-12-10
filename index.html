@@ -82,3 +82,14 @@ nav a{white-space:normal}
 <section class="darkband"><div class="container split"><div><div class="eyebrow">EzerTech Szerviz Kft.</div><h2>Megbízható segítség, átgondolt megoldások.</h2><p>Célunk, hogy a felmerülő műszaki és karbantartási problémákra praktikus, korrekt megoldást kínáljunk. A kisebb javításoktól a rendszeres gondoskodásig.</p><a class="btn" href="rolunk.html">Ismerjen meg minket</a></div><ul class="feature-list"><li>Javítás és hibaelhárítás</li><li>Szerelési munkák</li><li>Épület- és gépkarbantartás</li><li>Műszaki segítség</li><li>Kapcsolatfelvétel egyszerűen</li></ul></div></section></main><div class="cta"><div class="container cta-inner"><h2>Van egy megoldandó feladat?</h2><a class="btn" href="kapcsolat.html">Ajánlatot kérek</a></div></div>
 <footer><div class="container"><div class="foot"><div><strong>EzerTech Szerviz Kft.</strong><br><span>Mert a megoldás számít!</span></div><div>Telefon: <a href="tel:+36203599115">+36 20 359 9115</a><br>E-mail: <a href="mailto:ezertech@icloud.com">ezertech@icloud.com</a></div><div>Győrzámoly<br><a href="kapcsolat.html">Kapcsolatfelvétel</a></div>
 </div><div><br>Céginformációk:<br>Adószám: 13151577-2-08<br>Cégjegyzékszám: 08-09-039084<br>Bankszámlaszám:&nbsp;11600006-00000002-08698034<br></div></div><div class="copyright">© <span id="year"></span> EzerTech Szerviz Kft. – Minden jog fenntartva.</div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script src="script.js"></script></body></html>
+
+<script>
+  // Facebook fbclid követőkód eltávolítása a 404-es hiba elkerülése érdekében
+  (function() {
+    var url = window.location.href;
+    if (url.indexOf('fbclid=') !== -1) {
+      var newUrl = url.replace(/[\?&]fbclid=[^&#]+/g, '');
+      window.history.replaceState('', document.title, newUrl);
+    }
+  })();
+</script>
